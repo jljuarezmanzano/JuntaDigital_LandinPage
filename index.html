@@ -1,0 +1,443 @@
+<!DOCTYPE html>
+<html class="light" lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>JuntaDigital - Landing Page</title>
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="assets/css/global.css" rel="stylesheet" />
+    <script src="assets/js/tailwind-config.js"></script>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-50 font-display transition-colors duration-200">
+    <!-- TopNavBar -->
+    <div
+        class="relative w-full border-b border-slate-200 dark:border-slate-800 bg-surface-light dark:bg-surface-dark sticky top-0 z-50">
+        <div class="layout-container flex justify-center w-full">
+            <div class="max-w-[1280px] w-full px-4 md:px-10 py-3">
+                <header class="flex items-center justify-between whitespace-nowrap">
+                    <div class="flex items-center gap-3">
+                        <div class="text-primary size-8 flex items-center justify-center">
+                            <span class="material-symbols-outlined text-3xl">domain</span>
+                        </div>
+                        <a href="index.html">
+                            <h2 class="text-slate-900 dark:text-white text-xl font-bold leading-tight tracking-tight">
+                                JuntaDigital</h2>
+                        </a>
+                    </div>
+                    <div class="hidden lg:flex items-center gap-8">
+                        <a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary text-sm font-medium transition-colors"
+                            href="#funcionalidades">Funcionalidades</a>
+                        <a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary text-sm font-medium transition-colors"
+                            href="#beneficios">Beneficios</a>
+                        <a class="text-slate-600 dark:text-slate-300 hover:text-primary dark:hover:text-primary text-sm font-medium transition-colors"
+                            href="precios.html">Precios</a>
+                    </div>
+                    <div class="flex gap-3 items-center">
+                        <button id="acceso-anticipado"
+                            class="flex cursor-pointer items-center justify-center rounded-xl h-10 px-6 bg-primary hover:bg-primary-dark text-white text-sm font-bold transition-colors hover:scale-105 shadow-lg shadow-primary/20">
+                            <span>Acceso anticipado</span>
+                        </button>
+                    </div>
+                </header>
+            </div>
+        </div>
+    </div>
+    <div class="relative w-full overflow-hidden">
+        <div
+            class="absolute top-0 right-0 -mr-20 -mt-20 w-[500px] h-[500px] bg-primary/10 rounded-full blur-3xl pointer-events-none">
+        </div>
+        <div class="layout-container flex justify-center w-full">
+            <div class="max-w-[1280px] w-full px-4 md:px-10 py-12 md:py-20">
+                <div class="flex flex-col-reverse lg:flex-row gap-12 items-center">
+                    <div class="flex flex-col gap-6 flex-1 text-center lg:text-left">
+                        <div class="flex flex-col gap-4">
+                            <h1
+                                class="text-slate-900 dark:text-white text-4xl md:text-5xl lg:text-6xl font-black leading-tight tracking-[-0.033em]">
+                                Simplifica la Gestión de las Juntas de Comunidad
+                            </h1>
+                            <h2
+                                class="text-slate-600 dark:text-slate-300 text-lg font-normal leading-relaxed max-w-2xl mx-auto lg:mx-0">
+                                JuntaDigital te ofrece las herramientas necesarias para una gestión eficiente y
+                                transparente de las juntas de propietarios de tus comunidades
+                            </h2>
+                        </div>
+
+                        <!--                         <div class="flex flex-wrap gap-3 justify-center lg:justify-start pt-2">
+                            <button class="flex items-center justify-center rounded-xl h-12 px-8 bg-primary hover:bg-primary-dark text-white text-base font-bold transition-all transform hover:scale-105 shadow-lg shadow-primary/20">
+                                Ver Demo Gratis
+                            </button>
+                            <button class="flex items-center justify-center rounded-xl h-12 px-8 bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-900 dark:text-white text-base font-bold transition-colors">
+                                <span class="mr-2">Saber más</span>
+                                <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                            </button>
+                        </div>
+ -->
+                        <div
+                            class="flex items-center justify-center lg:justify-start gap-4 pt-4 text-xs font-medium text-slate-500 dark:text-slate-400">
+                            <div class="flex items-center gap-1">
+                                <span class="material-symbols-outlined text-green-500 text-base">check_circle</span>
+                                Sin compromiso de permanencia
+                            </div>
+                            <div class="flex items-center gap-1">
+                                <span class="material-symbols-outlined text-green-500 text-base">check_circle</span>
+                                Configuración en 5 min
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full lg:w-1/2 flex justify-center relative">
+                        <div
+                            class="relative w-full aspect-[4/3] rounded-2xl overflow-hidden shadow-2xl border border-slate-200 dark:border-slate-700 bg-slate-100 dark:bg-slate-800 group">
+                            <div class="absolute inset-0 bg-cover bg-center transition-transform duration-700 group-hover:scale-105"
+                                data-alt="Modern well-lit community office space with people collaborating on digital devices, depicting security, transparency, and ease of use"
+                                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDGjNRAN8xaSJ3uKj0XjTSWITePVtkPt7Wg79cTLU3atpiliQVk_xq0w1j5H94hl72h9Q0YfKbyCzBDVz8IQbP8wfXaLOP0bmkmWaP1JU_jRs0_bsfWYXnrT09fa860gsVyP-oJFEnEMgFvmhaTnHU7RS7YsmnW1kG62GrRy0KagF_cf_DpMhN5kDZyJy_FEbM3lwjRAf_IZZ1fF46h9eGYnduEs3r_ZJt03Hl_CVoUPunycmqhja3xCKbsXkw58srl9H7S1y5gI4k");'>
+                            </div>
+                            <div
+                                class="absolute bottom-6 left-6 right-6 bg-white/95 dark:bg-slate-900/95 backdrop-blur-sm p-4 rounded-xl shadow-lg border border-slate-100 dark:border-slate-700 animate-fade-in-up">
+                                <div class="flex items-center justify-between mb-2">
+                                    <div class="flex items-center gap-2">
+                                        <div class="w-2 h-2 rounded-full bg-green-500 animate-pulse"></div>
+                                        <span class="text-xs font-bold uppercase tracking-wider text-slate-500">Junta en
+                                            curso</span>
+                                    </div>
+                                    <span class="text-xs font-bold text-primary">85% Participación</span>
+                                </div>
+                                <div class="h-2 w-full bg-slate-100 dark:bg-slate-800 rounded-full overflow-hidden">
+                                    <div class="h-full bg-primary w-[85%] rounded-full"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div id="funcionalidades" class="relative w-full py-16 md:py-23 bg-background-light dark:bg-background-dark">
+        <div class="layout-container flex justify-center w-full">
+            <div class="max-w-[1280px] w-full px-4 md:px-10">
+                <div class="text-center mb-12">
+                    <h2
+                        class="text-slate-900 dark:text-white text-3xl md:text-4xl font-bold leading-tight tracking-[-0.015em]">
+                        Todas las herramientas que necesitas</h2>
+                    <p class="text-slate-500 dark:text-slate-400 mt-4 text-lg max-w-2xl mx-auto">Una suite completa
+                        diseñada para simplificar las tareas relacionadas con las juntas de propietarios.</p>
+                </div>
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <div
+                        class="group flex flex-col gap-4 rounded-2xl border border-slate-200 dark:border-slate-700 bg-surface-light dark:bg-surface-dark p-6 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-primary-light-blue/20 dark:bg-blue-900/20 text-primary flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors">
+                            <span class="material-symbols-outlined text-2xl">groups</span>
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <h3 class="text-slate-900 dark:text-white text-lg font-bold">Gestión de Juntas</h3>
+                            <p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">Convoca y celebra
+                                juntas de propietarios de forma sencilla y automatizada.</p>
+                        </div>
+                    </div>
+                    <div
+                        class="group flex flex-col gap-4 rounded-2xl border border-slate-200 dark:border-slate-700 bg-surface-light dark:bg-surface-dark p-6 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-primary-light-blue/20 dark:bg-blue-900/20 text-primary flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors">
+                            <span class="material-symbols-outlined text-2xl">how_to_vote</span>
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <h3 class="text-slate-900 dark:text-white text-lg font-bold">Voto Electrónico</h3>
+                            <p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">Votaciones seguras
+                                desde desde cualquier lugar. Sistema automático de votación ponderada.</p>
+                        </div>
+                    </div>
+                    <div
+                        class="group flex flex-col gap-4 rounded-2xl border border-slate-200 dark:border-slate-700 bg-surface-light dark:bg-surface-dark p-6 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-primary-light-blue/20 dark:bg-blue-900/20 text-primary flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors">
+                            <span class="material-symbols-outlined text-2xl">description</span>
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <h3 class="text-slate-900 dark:text-white text-lg font-bold">Gestión Documental</h3>
+                            <p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">Actas, presupuestos y
+                                facturas en la nube, accesibles 24/7 por todos los vecinos.</p>
+                        </div>
+                    </div>
+                    <div
+                        class="group flex flex-col gap-4 rounded-2xl border border-slate-200 dark:border-slate-700 bg-surface-light dark:bg-surface-dark p-6 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-primary-light-blue/20 dark:bg-blue-900/20 text-primary flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors">
+                            <span class="material-symbols-outlined text-2xl">forum</span>
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <h3 class="text-slate-900 dark:text-white text-lg font-bold">Comunicación</h3>
+                            <p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">Chat y tablón de
+                                anuncios para mantener la comunicación entre los propietarios y con el administrador.
+                            </p>
+                        </div>
+                    </div>
+                    <div
+                        class="group flex flex-col gap-4 rounded-2xl border border-slate-200 dark:border-slate-700 bg-surface-light dark:bg-surface-dark p-6 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-primary-light-blue/20 dark:bg-blue-900/20 text-primary flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors">
+                            <span class="material-symbols-outlined text-2xl">build_circle</span>
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <h3 class="text-slate-900 dark:text-white text-lg font-bold">Incidencias</h3>
+                            <p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">Reporte de averías con
+                                fotos y seguimiento en tiempo real de su estado.</p>
+                        </div>
+                    </div>
+                    <div
+                        class="group flex flex-col gap-4 rounded-2xl border border-slate-200 dark:border-slate-700 bg-surface-light dark:bg-surface-dark p-6 hover:shadow-xl hover:-translate-y-1 transition-all duration-300">
+                        <div
+                            class="w-12 h-12 rounded-xl bg-primary-light-blue/20 dark:bg-blue-900/20 text-primary flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors">
+                            <span class="material-symbols-outlined text-2xl">account_balance_wallet</span>
+                        </div>
+                        <div class="flex flex-col gap-2">
+                            <h3 class="text-slate-900 dark:text-white text-lg font-bold">Representación</h3>
+                            <p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">Delegación de
+                                asistencia segura, legal y rapida, con confirmación y registro automaticos.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="text-center mt-12">
+            <h2 class="text-slate-900 dark:text-white text-3xl md:text-4xl font-bold leading-tight tracking-[-0.015em]">
+                ¡Ya dispones de tu propia plataforma de servicios!</h2>
+            <p class="text-slate-500 dark:text-slate-400 mt-4 text-lg max-w-2xl mx-auto">No hay problema, disponemos de
+                una API de integración, desde la que podras consumir las herramientas de JuntaDigital de forma simple,
+                comoda y segura, quedando asi integradas en tu servicio o plataforma.</p>
+        </div>
+    </div>
+    <div id="beneficios" class="w-full py-16 md:py-24 bg-slate-50 dark:bg-[#151f25]">
+        <div class="layout-container flex flex-col items-center w-full px-4 md:px-10 max-w-[1280px] mx-auto">
+            <div class="text-center mb-16">
+                <h2 class="text-slate-900 dark:text-white text-3xl md:text-4xl font-bold leading-tight">¿Por qué
+                    digitalizar tus juntas?</h2>
+            </div>
+            <div class="flex flex-col gap-24">
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <div class="w-full md:w-1/2 order-2 md:order-1">
+                        <div
+                            class="bg-surface-light dark:bg-surface-dark p-6 rounded-2xl shadow-xl border border-slate-100 dark:border-slate-700 transform rotate-2 hover:rotate-0 transition-transform duration-500">
+                            <div class="h-64 w-full bg-cover bg-center rounded-xl"
+                                data-alt="A bright, modern desk with a neatly organized calendar, pens, and a digital tablet showing a task list, symbolizing efficient time management and organization"
+                                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuCgqqH2ru_va8AErI-TLSHqE4yNeDY9BbogtqvnR2eC7P6r3YJqmmfITevdRnPUAv9S5gAZ3-B1913VbVFF2FYdE10ecLTWkzJB7Cikos42dTxukAKaJdD8wDlDbtlkQXbKq7NhGQ-tuJP114zves-z83EAX01m05nimsht9kZFsuWr1etBnv9Vb-VStVXjjdPJpWqviFHzAi8Ln6vnCzyfVuEPsUWwOYcVjrKgPAdCOxz5BRkFfcuAo41oZDPNpm05g06LxjxcZyk");'>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-1/2 flex flex-col gap-6 order-1 md:order-2">
+                        <div
+                            class="w-12 h-12 rounded-full bg-primary-light-blue/20 dark:bg-blue-900/30 text-primary flex items-center justify-center">
+                            <span class="material-symbols-outlined">timer</span>
+                        </div>
+                        <h3 class="text-2xl md:text-3xl font-bold text-slate-900 dark:text-white">Ahorra hasta un 40% de
+                            tiempo</h3>
+                        <p class="text-slate-600 dark:text-slate-300 text-lg leading-relaxed">Olvídate de las
+                            interminables cadenas de emails y llamadas. Automatiza convocatorias, recordatorios y actas
+                            para dedicar tu tiempo a lo que realmente importa.</p>
+                        <ul class="flex flex-col gap-3 mt-2">
+                            <li class="flex items-center gap-3 text-slate-600 dark:text-slate-400">
+                                <span class="material-symbols-outlined text-green-500">check</span>
+                                Generación automática de actas
+                            </li>
+                            <li class="flex items-center gap-3 text-slate-600 dark:text-slate-400">
+                                <span class="material-symbols-outlined text-green-500">check</span>
+                                Notificaciones push instantáneas
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <div class="w-full md:w-1/2 flex flex-col gap-6 order-1">
+                        <div
+                            class="w-12 h-12 rounded-full bg-primary-light-blue/20 dark:bg-blue-900/30 text-primary flex items-center justify-center">
+                            <span class="material-symbols-outlined">visibility</span>
+                        </div>
+                        <h3 class="text-2xl md:text-3xl font-bold text-slate-900 dark:text-white">Transparencia Total
+                        </h3>
+                        <p class="text-slate-600 dark:text-slate-300 text-lg leading-relaxed">Genera confianza entre los
+                            vecinos. Toda la información está disponible para quien debe verla, cuando la necesita,
+                            eliminando sospechas y malentendidos.</p>
+                        <ul class="flex flex-col gap-3 mt-2">
+                            <li class="flex items-center gap-3 text-slate-600 dark:text-slate-400">
+                                <span class="material-symbols-outlined text-green-500">check</span>
+                                Repositorio histórico de documentos
+                            </li>
+                            <li class="flex items-center gap-3 text-slate-600 dark:text-slate-400">
+                                <span class="material-symbols-outlined text-green-500">check</span>
+                                Control de accesos y auditoría
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="w-full md:w-1/2 order-2">
+                        <div
+                            class="bg-surface-light dark:bg-surface-dark p-6 rounded-2xl shadow-xl border border-slate-100 dark:border-slate-700 transform -rotate-2 hover:rotate-0 transition-transform duration-500">
+                            <div class="h-64 w-full bg-cover bg-center rounded-xl"
+                                data-alt="A clean, bright office desk with a laptop displaying a clear, easy-to-understand dashboard with charts and graphs, emphasizing transparency and clear communication"
+                                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuDpf8z4DzVlLK4ou5B5lmpss7oILK6LG7RJyRfDKWwtLi5eV8Xf1LIzF7GTUDsGa7-Dv5mMB1b5RVT4FGZjQJ5pU4UBHxaBwjjUbSAC5EH84lxtUDkke0FE3OXWnQPDK-ZArMJARJMZ-OPbO19uZ3gfuPl-3nzSjAZSTkblJhoA3th72ctQlSsdY4ZczmsUc30CJ9DaH0lOlEj8aiMV_Kx2Z-ktdQCGPeGIzmoFyvAdqcbXD1apxJAUftdyQE4Z216s7Szps8CuZUU");'>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <div class="w-full md:w-1/2 order-2 md:order-1">
+                        <div
+                            class="bg-surface-light dark:bg-surface-dark p-6 rounded-2xl shadow-xl border border-slate-100 dark:border-slate-700 transform rotate-2 hover:rotate-0 transition-transform duration-500">
+                            <div class="h-64 w-full bg-cover bg-center rounded-xl"
+                                data-alt="Two hands holding a tablet showing a clear, digital voting interface with options, surrounded by people in a modern, well-lit setting, symbolizing efficient and transparent digital voting"
+                                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuBAwvZwBm_qSDVAMvouzggjsXYC3dTjJOgwAfPeniG6xbeYy5hQEaBqhIlxa_bG3E-SmcO_riSvyOBdLxKYbcFQmbPkXAvk8SpM3MjBxZwDrW2sFLkgl_CKlOsw0hOMo5H5i9y-LqWlpQrZHgy5q-yHkOLce9i-7gJGDOqvoSg10a6kLI2soivl4Wv6dPLDL393QtQs99sGKDRtuG5akFDPaPyW-Z-koaae53gX1B4929iSDKXJyx_DiS7RpRvenOD2GLURlsXMhnY");'>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="w-full md:w-1/2 flex flex-col gap-6 order-1 md:order-2">
+                        <div
+                            class="w-12 h-12 rounded-full bg-primary-light-blue/20 dark:bg-blue-900/30 text-primary flex items-center justify-center">
+                            <span class="material-symbols-outlined">ballot</span>
+                        </div>
+                        <h3 class="text-2xl md:text-3xl font-bold text-slate-900 dark:text-white">Eficiencia y
+                            Transparencia en Votaciones</h3>
+                        <p class="text-slate-600 dark:text-slate-300 text-lg leading-relaxed">Mejora la eficiencia y
+                            transparencia de tus juntas con la contabilización automatizada de votos y el control de
+                            asistencia (remota, delegada o presencial). Obtén resultados instantáneos y precisos en cada
+                            reunión.</p>
+                        <ul class="flex flex-col gap-3 mt-2">
+                            <li class="flex items-center gap-3 text-slate-600 dark:text-slate-400">
+                                <span class="material-symbols-outlined text-green-500">check</span>
+                                Recuento de votos automatizado
+                            </li>
+                            <li class="flex items-center gap-3 text-slate-600 dark:text-slate-400">
+                                <span class="material-symbols-outlined text-green-500">check</span>
+                                Control de asistencia integral
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="flex flex-col md:flex-row items-center gap-12">
+                    <div class="w-full md:w-1/2 flex flex-col gap-6 order-1">
+                        <div
+                            class="w-12 h-12 rounded-full bg-primary-light-blue/20 dark:bg-blue-900/30 text-primary flex items-center justify-center">
+                            <span class="material-symbols-outlined">verified_user</span>
+                        </div>
+                        <h3 class="text-2xl md:text-3xl font-bold text-slate-900 dark:text-white">Seguridad y Legalidad
+                            Garantizadas</h3>
+                        <p class="text-slate-600 dark:text-slate-300 text-lg leading-relaxed">Garantiza la tranquilidad
+                            de tu comunidad con procesos 100% legales. Nuestra plataforma cumple rigurosamente con la
+                            Ley de Propiedad Horizontal (LPH), RGPD y la normativa eIDAS para asegurar la validez
+                            jurídica de cada decisión.</p>
+                        <ul class="flex flex-col gap-3 mt-2">
+                            <li class="flex items-center gap-3 text-slate-600 dark:text-slate-400">
+                                <span class="material-symbols-outlined text-green-500">check</span>
+                                Cumplimiento LPH y eIDAS
+                            </li>
+                            <li class="flex items-center gap-3 text-slate-600 dark:text-slate-400">
+                                <span class="material-symbols-outlined text-green-500">check</span>
+                                Protección de datos (RGPD) en todos los procesos
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="w-full md:w-1/2 order-2">
+                        <div
+                            class="bg-surface-light dark:bg-surface-dark p-6 rounded-2xl shadow-xl border border-slate-100 dark:border-slate-700 transform -rotate-2 hover:rotate-0 transition-transform duration-500">
+                            <div class="h-64 w-full bg-cover bg-center rounded-xl"
+                                data-alt="A close-up of hands signing a legal document with a digital pen on a tablet, surrounded by legal books, clearly depicting security and legal compliance in a modern context"
+                                style='background-image: url("https://lh3.googleusercontent.com/aida-public/AB6AXuARInUDKHlgA9GxWGxMKN5P0wqjiYjv1Reknugj9FTy_9qqNHXf8ekETQfnzLCfGNmMzwjJKxCzD92f4O7aTNjZwhjpIp13vf8WE9CPfGiKwsvbtcvyawfbjl97ZV-FkAFbmO02VEy2qisGjKEHHZTFKneRnfojOAWNvTG_8XGNQWhIrMW6xO5sb9kcRaiHtIDjRbJ9Z6VOXupl1In2xOLSYiXLhL2Ntv5wo4bxJu6cKZjitSNAshuO54DX6OAPDfwVesiBkzHeSBo");'>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- Llamada a la accion-->
+    <div class="w-full bg-background-light dark:bg-background-dark py-20 px-4">
+        <div class="max-w-5xl mx-auto bg-primary rounded-3xl overflow-hidden shadow-2xl relative">
+            <div class="flex flex-col md:flex-row items-center">
+                <!-- Imagen a la izquierda -->
+                <div class="hidden md:block w-1/2 h-[450px] p-6">
+                    <img src="assets/img/persona_laptop.png" alt="Persona con laptop" class="w-full h-full object-cover rounded-2xl shadow-inner">
+                </div>
+                <!-- Contenido a la derecha -->
+                <div class="relative z-10 px-8 py-12 md:py-16 md:px-12 w-full md:w-1/2 flex flex-col gap-6 items-start text-left">
+                    <h2 class="text-white text-3xl md:text-4xl font-black tracking-tight mb-2">Únete a la revolución digital</h2>
+                    <p class="text-white/90 text-lg font-medium opacity-90">Deja atrás el papel y las discusiones. Prueba JuntaDigital hoy mismo y transforma como gestionas tus comunidades.</p>
+                    <div class="flex flex-col items-center gap-3 w-full max-w-sm mt-2">
+                        <input class="w-full h-12 rounded-xl border-0 px-4 text-slate-900 placeholder:text-slate-500 focus:ring-2 focus:ring-accent-indigo bg-white shadow-sm" placeholder="Tu correo electrónico" type="email">
+                        <button class="w-[60%] h-11 px-6 bg-accent-indigo text-white font-bold rounded-xl hover:bg-slate-800 transition-colors shadow-lg whitespace-nowrap">Empezar ahora</button>
+                    </div>
+                    <p class="text-sm text-white/80 opacity-70">1 mes gratis para las 100 primeras inscripciones.</p>
+                </div>
+            </div>
+            <!-- Decoraciones absolutas -->
+            <div class="absolute top-0 left-0 w-64 h-64 bg-white opacity-10 rounded-full -translate-x-1/2 -translate-y-1/2 pointer-events-none"></div>
+            <div class="absolute bottom-0 right-0 w-64 h-64 bg-accent-indigo opacity-10 rounded-full translate-x-1/2 translate-y-1/2 pointer-events-none"></div>
+        </div>
+    </div>
+    <!-- Footer -->
+    <footer class="w-full bg-zinc-100 dark:bg-zinc-900 border-t border-zinc-200 dark:border-zinc-800">
+        <div class="container mx-auto px-4 py-8">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
+                <div class="flex flex-col gap-4 col-span-2 md:col-span-1">
+                    <div class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-primary text-2xl">domain</span>
+                        <span class="font-bold text-slate-900 dark:text-white text-lg">JuntaDigital</span>
+                    </div>
+                    <p class="text-sm text-zinc-500 dark:text-zinc-400">Gestiona tu comunidad de propietarios de forma
+                        fácil y eficiente.</p>
+                </div>
+                <div class="flex flex-col gap-3">
+                    <h3 class="font-semibold text-sm text-zinc-900 dark:text-white">Producto</h3>
+                    <a class="text-sm text-zinc-600 dark:text-zinc-300 hover:text-primary dark:hover:text-primary transition-colors"
+                        href="#funcionalidades">Funcionalidades</a>
+                    <a class="text-sm text-zinc-600 dark:text-zinc-300 hover:text-primary dark:hover:text-primary transition-colors"
+                        href="#beneficios">Beneficios</a>
+                    <a class="text-sm text-zinc-600 dark:text-zinc-300 hover:text-primary dark:hover:text-primary transition-colors"
+                        href="precios.html">Precios</a>
+                    <a class="text-sm text-zinc-600 dark:text-zinc-300 hover:text-primary dark:hover:text-primary transition-colors"
+                        href="contacto.html">Registro</a>
+
+                </div>
+                <div class="flex flex-col gap-3">
+                    <h3 class="font-semibold text-sm text-zinc-900 dark:text-white">Recursos</h3>
+                    <a class="text-sm text-zinc-600 dark:text-zinc-300 hover:text-primary dark:hover:text-primary transition-colors"
+                        href="en_desarrollo.html">Documentación</a>
+                    <a class="text-sm text-zinc-600 dark:text-zinc-300 hover:text-primary dark:hover:text-primary transition-colors"
+                        href="en_desarrollo.html">Acceso</a>
+                </div>
+                <div class="flex flex-col gap-3">
+                    <h3 class="font-semibold text-sm text-zinc-900 dark:text-white">Empresa</h3>
+                    <a class="text-sm text-zinc-600 dark:text-zinc-300 hover:text-primary dark:hover:text-primary transition-colors"
+                        href="#">Sobre Nosotros</a>
+                    <a class="text-sm text-zinc-600 dark:text-zinc-300 hover:text-primary dark:hover:text-primary transition-colors"
+                        href="contacto.html">Contacto</a>
+                    <a class="text-sm text-zinc-600 dark:text-zinc-300 hover:text-primary dark:hover:text-primary transition-colors"
+                        href="#">Soporte</a>
+                </div>
+            </div>
+            <div
+                class="mt-8 border-t border-zinc-200 dark:border-zinc-700 pt-6 flex flex-col sm:flex-row justify-between items-center gap-4">
+                <p class="text-sm text-zinc-500 dark:text-zinc-400">© 2024 JuntaDigital. Todos los derechos reservados.
+                </p>
+                <div class="flex gap-6">
+                    <a class="text-sm text-zinc-500 dark:text-zinc-400 hover:text-primary transition-colors"
+                        href="aviso_legal.html">Aviso Legal</a>
+                    <a class="text-sm text-zinc-500 dark:text-zinc-400 hover:text-primary transition-colors"
+                        href="terminos_servicio.html">Condiciones de servicio</a>
+                    <a class="text-sm text-zinc-500 dark:text-zinc-400 hover:text-primary transition-colors"
+                        href="politica_privacidad.html">Política de privacidad</a>
+                    <a class="text-sm text-zinc-500 dark:text-zinc-400 hover:text-primary transition-colors"
+                        href="politica_cookies.html">Política de cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

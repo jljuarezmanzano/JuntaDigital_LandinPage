@@ -1,0 +1,68 @@
+:root {
+  /* Brand Colors */
+  --primary-light-blue: #87CEEB;
+  --primary: #4A90E2;
+  --primary-dark: #3A7BD5;
+  --accent-indigo: #2C3E50;
+  --background-light: #F8F8F8;
+  --background-dark: #1A1A1A;
+  --surface-light: #FFFFFF;
+  --surface-dark: #2B2B2B;
+  
+  /* Blue variations */
+  --blue-50: #E3F2FD;
+  --blue-100: #BBDEFB;
+  --blue-500: #2196F3;
+  --blue-900: #0D47A1;
+}
+
+/* Base Styles */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Custom Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.6s ease-out forwards;
+}
+
+/* Scrollbar Customization (Optional/Premium Feel) */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background-light);
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+.dark ::-webkit-scrollbar-track {
+  background: var(--background-dark);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: #475569;
+}
